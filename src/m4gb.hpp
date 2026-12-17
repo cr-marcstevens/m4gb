@@ -1176,11 +1176,11 @@ namespace gb
 						--divbit;
 					while (toit != toadd.begin() && toit->first > tmpp.size() - 1)
 						--toit;
-					if (toit->first == tmpp.size() - 1)
+					if (toit != toadd.end() && toit->first == tmpp.size() - 1)
 						add_to(tmpp, (-tmpp.back()) / toit->second.back(), toit->second);
-					else if (taorit->first == tmpp.size() - 1)
+					else if (taorit != toadd_oldred.end() && taorit->first == tmpp.size() - 1)
 						add_to(tmpp, (-tmpp.back()) / taorit->second.back(), taorit->second);
-					else if (divbit->first == tmpp.size() - 1)
+					else if (divbit != divisable.end() && divbit->first == tmpp.size() - 1)
 						add_to(tmpp, (-tmpp.back()) / divbit->second.back(), divbit->second);
 					else
 						break;
